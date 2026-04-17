@@ -1,0 +1,209 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Sketchup glTF Exporter v1.2.6 by Centaur"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "samplers": [
+    {
+    }
+  ],
+  "nodes": [
+    {
+      "name": "root",
+      "mesh": 0
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "metallicFactor": 0.1,
+        "roughnessFactor": 0.9
+      },
+      "name": "Color_A01"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2176,
+          0.2176,
+          0.2176,
+          1.0
+        ],
+        "metallicFactor": 0.1,
+        "roughnessFactor": 0.9
+      },
+      "name": "default material",
+      "doubleSided": true
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2158,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "metallicFactor": 0.1,
+        "roughnessFactor": 0.9
+      },
+      "name": "Color_J01"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "metallicFactor": 0.1,
+        "roughnessFactor": 0.9
+      },
+      "name": "Color_E01"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "mode": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 3,
+          "mode": 4,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 4,
+          "mode": 4,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 5,
+          "mode": 4,
+          "material": 3
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 65,
+      "type": "VEC3",
+      "min": [
+        0.0,
+        -8.69439464333496e-15,
+        -141.99023995144293
+      ],
+      "max": [
+        92.03740800000003,
+        102.92791199999999,
+        2.2539118308573626e-14
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 65,
+      "type": "VEC3",
+      "min": [
+        -1.0,
+        -0.9999998021483726,
+        -0.9971244279619356
+      ],
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5121,
+      "count": 141,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5121,
+      "count": 60,
+      "type": "SCALAR",
+      "byteOffset": 141
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5121,
+      "count": 12,
+      "type": "SCALAR",
+      "byteOffset": 201
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5121,
+      "count": 69,
+      "type": "SCALAR",
+      "byteOffset": 213
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 780,
+      "target": 34962,
+      "byteStride": 12
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 780,
+      "byteLength": 780,
+      "target": 34962,
+      "byteStride": 12
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1560,
+      "byteLength": 282,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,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",
+      "byteLength": 1842
+    }
+  ]
+}
